@@ -18,7 +18,7 @@ Website e-commerce **trang sức ngọc phỉ thúy (jadeite) Myanmar Type A 100
 ### Link quan trọng
 | Gì | Đâu |
 |---|---|
-| Production | https://mjade.vercel.app |
+| Production | https://mjade.com.vn (tên miền chính, DNS tại Mắt Bão: A @ và A www → 76.76.21.21) · dự phòng https://mjade.vercel.app |
 | GitHub repo | https://github.com/ledinhchanhtue-lang/mjade (branch `main`, auto-deploy khi push) |
 | Vercel project | tuele-s-projects/mjade (account `ledinhchanhtue-5572`) |
 
