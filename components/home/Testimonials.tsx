@@ -6,7 +6,7 @@ import { testimonialsSection } from "@/data/home";
 
 export default function Testimonials() {
   return (
-    <section className="w-full bg-background-warm px-5 py-14 md:px-10 lg:px-[72px] lg:py-20">
+    <section className="w-full bg-white px-5 py-14 md:px-10 md:py-20 lg:px-[72px] lg:py-24">
       <div className="mx-auto max-w-content">
         <div className="text-center">
           <SectionLabel>{testimonialsSection.eyebrow}</SectionLabel>
@@ -21,7 +21,7 @@ export default function Testimonials() {
             <Reveal
               key={t.name}
               delay={i * 100}
-              className="flex flex-col border border-border bg-white p-7"
+              className="flex flex-col border border-border bg-background p-7"
             >
               <Image
                 src={t.image}
@@ -40,7 +40,7 @@ export default function Testimonials() {
                   href={t.source}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-3 inline-block text-[11px] uppercase tracking-[0.1em] text-jade-deep transition-opacity hover:opacity-70"
+                  className="tap-target mt-3 inline-block text-[11px] uppercase tracking-[0.1em] text-jade-deep transition-opacity hover:opacity-70"
                 >
                   Xem bài gốc trên Facebook →
                 </a>

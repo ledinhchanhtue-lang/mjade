@@ -640,7 +640,24 @@ function ContentTab() {
                     placeholder="https://www.facebook.com/MjadeNo.1/"
                   />
                 </Field>
+                <Field label="Link Instagram (để trống = ẩn icon ở footer)">
+                  <Input
+                    value={site.data.instagramUrl ?? ""}
+                    onChange={(e) => site.update((d) => void (d.instagramUrl = e.target.value))}
+                    placeholder="https://www.instagram.com/..."
+                  />
+                </Field>
+                <Field label="Link YouTube (để trống = ẩn icon ở footer)">
+                  <Input
+                    value={site.data.youtubeUrl ?? ""}
+                    onChange={(e) => site.update((d) => void (d.youtubeUrl = e.target.value))}
+                    placeholder="https://www.youtube.com/@..."
+                  />
+                </Field>
               </Row>
+              <p className="text-[12px] text-text-secondary">
+                Link Facebook ở trên cũng dùng cho icon Facebook ở chân trang.
+              </p>
             </Card>
 
             <Card title="Nút & chữ khu vực mua hàng">

@@ -71,7 +71,7 @@ export default async function ConsultPage({ searchParams }: Props) {
               </p>
               <a
                 href={`tel:${site.phone}`}
-                className="mt-2 inline-block text-[14px] text-jade-deep underline-offset-4 hover:underline"
+                className="tap-target mt-2 inline-block text-[14px] text-jade-deep underline-offset-4 hover:underline"
               >
                 {site.phone}
               </a>
@@ -80,7 +80,7 @@ export default async function ConsultPage({ searchParams }: Props) {
               </p>
               <a
                 href={`mailto:${site.email}`}
-                className="mt-2 inline-block text-[14px] text-jade-deep underline-offset-4 hover:underline"
+                className="tap-target mt-2 inline-block text-[14px] text-jade-deep underline-offset-4 hover:underline"
               >
                 {site.email}
               </a>

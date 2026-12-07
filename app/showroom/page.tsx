@@ -45,7 +45,7 @@ export default function ShowroomPage() {
               </p>
               <a
                 href={`tel:${site.phone}`}
-                className="mt-2 flex items-center gap-2.5 text-[14px] text-text-secondary transition-colors hover:text-jade-deep"
+                className="tap-target mt-2 flex items-center gap-2.5 text-[14px] text-text-secondary transition-colors hover:text-jade-deep"
               >
                 <Phone size={17} strokeWidth={1.5} className="flex-none text-jade-deep" />
                 {site.phone}
@@ -56,7 +56,7 @@ export default function ShowroomPage() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-5 inline-block text-[11px] font-medium uppercase tracking-[0.12em] text-jade-deep underline-offset-4 hover:underline"
+                className="tap-target mt-5 inline-block text-[11px] font-medium uppercase tracking-[0.12em] text-jade-deep underline-offset-4 hover:underline"
               >
                 Xem bản đồ →
               </a>

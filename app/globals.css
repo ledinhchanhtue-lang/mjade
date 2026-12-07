@@ -65,3 +65,22 @@ body {
   outline: 2px solid var(--color-jade-deep);
   outline-offset: 2px;
 }
+
+/* Mở rộng vùng bấm của link dạng chữ trên màn hình cảm ứng (≈44px) mà không đổi layout. */
+@media (pointer: coarse) {
+  .tap-target {
+    position: relative;
+  }
+  .tap-target::after {
+    content: "";
+    position: absolute;
+    inset: -13px -8px;
+  }
+}
+
+/* Cân bằng độ dài các dòng tiêu đề — tránh 1 chữ mồ côi rớt xuống dòng cuối. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

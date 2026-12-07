@@ -76,13 +76,13 @@ export default function AboutPage() {
         lead="MJADE tồn tại với một niềm tin giản dị: người phụ nữ xứng đáng được sở hữu viên ngọc thật, với thông tin thật, qua một trải nghiệm được thiết kế riêng cho mình."
       />
 
-      <div className="relative mx-5 aspect-[2000/1100] max-h-[420px] overflow-hidden md:mx-10 lg:mx-[72px]">
+      <div className="relative mx-5 h-[260px] overflow-hidden sm:h-[340px] md:mx-10 md:h-[420px] lg:mx-auto lg:h-[480px] lg:max-w-content">
         <Image
           src="/images/editorial/story-hero.webp"
-          alt="Dây chuyền vàng điểm đá xanh lục trên nền áo dệt màu ngà, ánh sáng ấm"
+          alt="Người phụ nữ tựa vai, đeo chuỗi và vòng tay ngọc phỉ thúy, phông cửa gỗ đỏ"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-[center_40%]"
         />
       </div>
 

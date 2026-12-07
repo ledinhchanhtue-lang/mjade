@@ -69,13 +69,13 @@ export default function StoryPage() {
         }
       />
 
-      <div className="relative aspect-[2000/1100] max-h-[480px] w-full overflow-hidden">
+      <div className="relative h-[280px] w-full overflow-hidden sm:h-[380px] md:h-[460px] lg:h-[540px]">
         <Image
           src="/images/editorial/story-hero.webp"
-          alt="Dây chuyền vàng điểm đá xanh lục trên áo dệt màu ngà trong ánh sáng ấm"
+          alt="Người phụ nữ tựa vai, đeo chuỗi và vòng tay ngọc phỉ thúy, phông cửa gỗ đỏ"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-[center_40%]"
         />
       </div>
 

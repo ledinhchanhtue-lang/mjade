@@ -1,3 +1,5 @@
+import { site } from "@/data/site";
+
 export type FooterColumn = {
   title: string;
   links: { label: string; href: string }[];
@@ -33,8 +35,9 @@ export const footerColumns: FooterColumn[] = [
   },
 ];
 
+/** Chỉ hiện mạng xã hội đã có link thật (sửa trong /admin → Liên hệ). */
 export const socialLinks = [
-  { label: "Facebook", href: "https://facebook.com", icon: "facebook" as const },
-  { label: "Instagram", href: "https://instagram.com", icon: "instagram" as const },
-  { label: "Youtube", href: "https://youtube.com", icon: "youtube" as const },
-];
+  { label: "Facebook", href: site.facebookUrl?.trim() ?? "", icon: "facebook" as const },
+  { label: "Instagram", href: site.instagramUrl?.trim() ?? "", icon: "instagram" as const },
+  { label: "Youtube", href: site.youtubeUrl?.trim() ?? "", icon: "youtube" as const },
+].filter((s) => /^https?:\/\//i.test(s.href));

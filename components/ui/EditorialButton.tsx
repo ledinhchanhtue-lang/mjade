@@ -18,7 +18,7 @@ export default function EditorialButton({
     return (
       <Link
         href={href}
-        className={`group inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-jade-deep transition-colors hover:text-accent-warm ${className}`}
+        className={`tap-target group inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-jade-deep transition-colors hover:text-accent-warm ${className}`}
       >
         {children}
         <ArrowRight

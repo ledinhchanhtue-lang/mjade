@@ -24,6 +24,9 @@ export type Site = {
   footerTheme?: string;
   /** Link trang/Messenger Facebook cho nút chat nổi. Trống = ẩn nút. */
   facebookUrl?: string;
+  /** Link Instagram / YouTube của MJADE (trống = ẩn icon ở footer). */
+  instagramUrl?: string;
+  youtubeUrl?: string;
   /** Link Zalo đầy đủ (hoặc số điện thoại) cho nút chat nổi. Trống = ẩn nút. */
   zaloUrl?: string;
   /** (Cũ) Số điện thoại Zalo — vẫn hỗ trợ nếu chưa điền zaloUrl. */

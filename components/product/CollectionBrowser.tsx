@@ -172,7 +172,7 @@ export default function CollectionBrowser({ products }: { products: Product[] })
         <button
           type="button"
           onClick={() => setDrawerOpen(true)}
-          className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.1em] text-text-primary"
+          className="tap-target inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.1em] text-text-primary"
         >
           <SlidersHorizontal size={15} strokeWidth={1.5} />
           Bộ lọc{activeCount > 0 ? ` (${activeCount})` : ""}

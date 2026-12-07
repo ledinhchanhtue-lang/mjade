@@ -20,7 +20,7 @@ export default function FeaturedCollection() {
             </div>
             <Link
               href="/bo-suu-tap"
-              className="group inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.14em] text-text-primary transition-colors hover:text-jade-deep"
+              className="tap-target group inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.14em] text-text-primary transition-colors hover:text-jade-deep"
             >
               Xem tất cả
               <ArrowRight

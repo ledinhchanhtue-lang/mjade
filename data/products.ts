@@ -105,6 +105,8 @@ export function formatPrice(p: Product): string {
 export const limitedPieces = limitedProducts.map((p) => ({
   id: p.id,
   slug: p.slug,
+  name: p.shortName.replace(/\s*\n\s*/g, " ").trim() || p.name.trim(),
+  price: formatPrice(p),
   image: p.thumbnail,
   imageAlt: p.imageAlt,
 }));

@@ -10,7 +10,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
           <li key={item.label} className="flex items-center gap-2">
             {i > 0 && <span aria-hidden>/</span>}
             {item.href ? (
-              <Link href={item.href} className="transition-colors hover:text-jade-deep">
+              <Link href={item.href} className="tap-target transition-colors hover:text-jade-deep">
                 {item.label}
               </Link>
             ) : (
