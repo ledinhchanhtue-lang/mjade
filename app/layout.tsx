@@ -9,7 +9,7 @@ import { getFontPreset } from "./fonts";
 import { site } from "@/data/site";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://mjade.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://mjade.com.vn";
 
 export const metadata: Metadata = {
   title: {
